@@ -1,0 +1,16 @@
+{
+  "q10_coverage": 0.13068181818181818,
+  "q50_coverage": 0.4309210526315789,
+  "q90_coverage": 0.9369019138755981,
+  "tft_sharpe": 1.1901,
+  "tft_dir_acc": 0.4982,
+  "bh_sharpe": 0.8111,
+  "sharpe_improvement": 46.7,
+  "top_features": [
+    "atr_norm",
+    "vol_ratio_z",
+    "rsi_norm",
+    "realized_vol",
+    "macd_hist"
+  ]
+}
